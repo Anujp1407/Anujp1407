@@ -22,7 +22,7 @@ I build practical projects using Python, Java, C++, and SQL to solve real-world 
 
 ### 📫 Connect With Me
 - **LinkedIn:** [Anuj Pandey](https://www.linkedin.com/in/anuj-pandey-866342253)
-- **Email:** anujp9010@gmail.com## Hi there 👋
+- **Email:** anujp9010@gmail.com## Hi there👋
 
 <!--
 **Anujp1407/Anujp1407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
